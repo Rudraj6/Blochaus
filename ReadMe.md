@@ -1,4 +1,4 @@
-# Land Registration System Using Blockchain
+<!-- # Land Registration System Using Blockchain
 
 
 ## Table of Contents
@@ -222,4 +222,4 @@ This project contains mainly two steps:
  <img src="readme_assests/9.Seller accepting buyer request.png" width="400" height="300"> 
  <img src="readme_assests/10.Buyer making paymet.png" width="400" height="300"> 
  <img src="readme_assests/11.Ownership transferred to buyer.png" width="400" height="300"> 
-
+ -->
